@@ -1,0 +1,22 @@
+simple.c:
+This file contains a basic C program that prints a message to the screen.
+It is used to verify that the compiler and execution environment are working
+correctly.
+
+fork_example.c:
+This program demonstrates process creation in Linux using the fork() system call.
+After calling fork(), both the parent and child processes execute the same code,
+showing how Linux handles multiple processes.
+
+file1.c:
+This file contains a function definition that is used by another source file.
+It is used to demonstrate multi-file compilation and linking.
+
+file2.c:
+This file contains the main function and calls the function defined in file1.c.
+It shows how the linker connects functions across multiple source files.
+
+Makefile:
+The Makefile automates the compilation process. It allows all C source files to be
+compiled into executables using a single command. This simplifies building the
+project and avoids writing long gcc commands manually.

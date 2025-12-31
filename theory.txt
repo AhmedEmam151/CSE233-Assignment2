@@ -1,0 +1,9 @@
+Linker:
+The linker is a system program that combines multiple object files into a single
+executable file. It resolves references between functions and variables that are
+defined in different source files and links required libraries to the program.
+
+Loader:
+The loader is responsible for loading the executable program into memory.
+It prepares the program for execution by loading shared libraries, setting up
+memory space, and starting the execution of the program from the main function.
